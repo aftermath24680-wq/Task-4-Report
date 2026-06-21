@@ -1,0 +1,10 @@
+Task 4 Report 
+
+The line counter = counter - 1; decreases the value of counter by 1 after each loop iteration. This allows the countdown to decrease from 5 to 1. Without this line, the value of counter would never change, the while loop condition would always remain true, and the program would run forever in an infinite loop at counter 5.
+
+The changed lines in the code would be:
+int counter=7;
+counter =counter -1;
+
+The setup()  function is a special Arduino function that runs once when the board is powered on or reset. It is used to start up the program, such as setting pin modes and starting Serial communication.
+A while loop is a control structure that repeats a block of code as long as its condition is true. It can run many times and is placed inside functions such as the setup() function or loop() function.
